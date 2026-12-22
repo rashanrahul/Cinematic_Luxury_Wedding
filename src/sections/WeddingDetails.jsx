@@ -74,7 +74,7 @@ export default function WeddingDetails() {
 
           <h3 className="font-serif text-8xl md:text-[150px] font-light my-3">
             31
-          </h3>
+          </h3> <br></br>
 
           <p className="text-sm tracking-[0.5em] uppercase text-white/70">
             2027 · Sunday

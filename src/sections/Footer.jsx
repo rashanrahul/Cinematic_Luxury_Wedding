@@ -56,6 +56,10 @@ export default function Footer() {
             © 2027 Jasmine & Rayan. All Rights Reserved.
           </p>
 
+          <p className="text-white/40 text-xs tracking-wider">
+            Aradhana Invitations : +94 70 793 7390
+          </p>
+
           <p className="flex items-center gap-2 text-white/40 text-xs">
             Made with
             <Heart size={13} className="text-[#c9a66b]" />
